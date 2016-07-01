@@ -25,3 +25,6 @@
 
 ![](https://raw.githubusercontent.com/pocmo/WebCards/master/screenshots/usecase_vimeo.png)
 
+### Animation
+
+![](https://raw.githubusercontent.com/pocmo/WebCards/master/screenshots/animated_instagram.gif)
